@@ -5,12 +5,12 @@ import WhatsApp from "../../assets/whatsapp.png";
 
 import { useNavigate } from "react-router-dom";
 
-import aboutHero from "../../assets/Toyota KDH Highroof 1.jpeg";
+import aboutHero from "../../assets/ramayanaTour-hero.jpg";
 
-import dhamma from "../../assets/adamPeak-1.jpg";
-import sigiriya from "../../assets/adamPeak-2.jpg";
-import kandy from "../../assets/battala-1.jpg";
-import temple from "../../assets/negombo-1.jpg";
+import dhamma from "../../assets/nallur.jpg";
+import sigiriya from "../../assets/Seetha_Amman_Temple_Seetha_Eliya.jpg";
+import kandy from "../../assets/ella-ravana-falls.jpg";
+import temple from "../../assets/katharagama-1.jpg";
 
 function RamayanaTour() {
 
@@ -51,14 +51,14 @@ function RamayanaTour() {
                         data-aos="fade-up"
                         className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl font-extrabold leading-tight"
                     >
-                        10 Days of Sri Lanka Tour
+                        Ramayana Tour
                     </h1>
                     <p
                         data-aos="fade-up"
                         data-aos-delay="150"
                         className="mt-4 sm:mt-6 max-w-full sm:max-w-2xl md:max-w-3xl text-sm sm:text-base md:text-lg"
                     >
-                        Experience the heart of Sri Lanka through its culture and heritage.
+                        Discover the legendary Ramayana Trail, where ancient history, culture, and natural beauty come together in a magical journey across Sri Lanka.
                     </p>
                 </div>
             </section>
@@ -72,9 +72,7 @@ function RamayanaTour() {
                         data-aos-delay="150"
                         className="mx-auto mt-6 max-w-4xl text-gray-600 leading-relaxed"
                     >
-                        Embark on a captivating 10-day journey through the heart of Sri Lanka, beginning with the vibrant coastal town of Negombo. Experience a thrilling safari in Wilpattu National Park, and explore the ancient city of Anuradhapura, home to sacred Buddhist sites. Climb the iconic Sigiriya Rock Fortress and immerse yourself in the rich culture of Kandy, including a traditional Kandyan cultural show.
-
-                        Enjoy the scenic beauty of Nuwara Eliya with its lush tea plantations before heading south to relax on the stunning beaches of Galle or Mirissa. This tour combines cultural heritage, breathtaking landscapes, and unforgettable experiences, perfect for travelers seeking a diverse Sri Lankan adventure.
+                        Embark on a unique journey through Sri Lanka, exploring the sacred Ramayana Trail and the cultural richness of Jaffna. Discover ancient legends connected to Lord Rama, Sita, and Ravana as you visit iconic Ramayana sites such as Munneswaram Temple, Seetha Amman Temple in Nuwara Eliya, Ashok Vatika (Hakgala), Ravana Falls, and Divurumpola. Continue your journey north to Jaffna, a vibrant cultural hub known for its historic temples, Jaffna Fort, Nallur Kandaswamy Kovil, and authentic Tamil heritage. This tour blends mythology, spirituality, and cultural discovery, offering a truly meaningful Sri Lankan experience.
                     </p>
 
                     {/* Duration Bar */}
@@ -142,343 +140,165 @@ function RamayanaTour() {
 
                         {/* ================= DAY 1 ================= */}
                         <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button
-                                onClick={() => setDay1(!day1)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 1: Arrival in Colombo & Transfer to Negombo</span>
+                            <button onClick={() => setDay1(!day1)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 1: Arrival in Colombo & Kelaniya Temple</span>
                                 <span>{day1 ? "−" : "+"}</span>
                             </button>
 
                             {day1 && (
                                 <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
-                                    <p>
-                                        Arrival: Meet and greet at Colombo Airport.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Negombo: Approx. 30-minute drive.
-                                    </p>
-
-                                    <p>
-                                        Relax at Negombo Beach: Enjoy the beach and explore local markets.
-                                    </p>
-
-                                    <p className="font-semibold">Overnight stay in Negombo.</p>
-
+                                    <p>Arrival at Colombo International Airport and meet & greet.</p>
+                                    <p>Visit <b>Kelaniya Temple</b> – Ancient temple linked to Ramayana era.</p>
+                                    <p>City tour of Colombo (optional).</p>
+                                    <p className="font-semibold">Overnight stay in Colombo.</p>
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 2 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="150" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button
-                                onClick={() => setDay2(!day2)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 2: Negombo to Wilpattu (Safari) & Anuradhapura</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay2(!day2)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 2: Colombo → Munneswaram Temple → Wilpattu</span>
                                 <span>{day2 ? "−" : "+"}</span>
                             </button>
 
                             {day2 && (
                                 <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
-                                    <p>
-                                        Breakfast at Hotel.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Wilpattu: Approx. 2-hour drive.
-                                    </p>
-
-                                    <p>
-                                        Wilpattu National Park Safari: Morning jeep safari to spot leopards and other wildlife. (Safari duration: approx. 3 hours)
-                                    </p>
-
-                                    <p>
-                                        Transfer to Anuradhapura: Approx. 1-hour drive.
-                                    </p>
-
-                                    <p>
-                                        Lunch in Anuradhapura.
-                                    </p>
-
-                                    <p>
-                                        Explore Anuradhapura: Visit sacred sites such as the Sri Maha Bodhi tree and ancient stupas. (Visit duration: approx. 3 hours)
-                                    </p>
-
-                                    <p className="font-semibold">Overnight stay in Anuradhapura.</p>
-
+                                    <p>Visit <b>Munneswaram Temple</b> – One of the key Ramayana-linked shrines.</p>
+                                    <p>Continue to Wilpattu National Park for evening safari.</p>
+                                    <p>Wildlife safari experience (leopard, elephant spotting).</p>
+                                    <p className="font-semibold">Overnight stay near Wilpattu / Anuradhapura.</p>
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 3 ================= */}
-                        <div
-                            data-aos="fade-up"
-                            data-aos-delay="300"
-                            className="overflow-hidden rounded-lg border bg-white shadow"
-                        >
-                            <button
-                                onClick={() => setDay3(!day3)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 3: Explore Anuradhapura</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay3(!day3)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 3: Wilpattu → Anuradhapura → Jaffna</span>
                                 <span>{day3 ? "−" : "+"}</span>
                             </button>
 
                             {day3 && (
-                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
-
-                                    <p>
-                                        Breakfast at Hotel.
-                                    </p>
-
-                                    <p>
-                                        Full Day in Anuradhapura: Continue exploring ancient ruins and temples, including the Ruwanwelisaya stupa and the Isurumuniya Temple. (Visit duration: flexible)
-                                    </p>
-
-                                    <p>
-                                        Lunch in Anuradhapura.
-                                    </p>
-
-                                    <p>
-                                        Visit Local Markets: Experience local culture and cuisine.
-                                    </p>
-
-                                    <p className="font-semibold text-[#0A3A5E]">
-                                        Overnight stay in Anuradhapura.
-                                    </p>
-
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Explore sacred city of Anuradhapura (optional short visit).</p>
+                                    <p>Transfer to <b>Jaffna</b> – cultural journey to Northern Sri Lanka.</p>
+                                    <p className="font-semibold">Overnight stay in Jaffna.</p>
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 4 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay4(!day4)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 4: Anuradhapura to Sigiriya</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay4(!day4)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 4: Explore Jaffna</span>
                                 <span>{day4 ? "−" : "+"}</span>
                             </button>
-                            {day4 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Transfer to Sigiriya: Approx. 2.5-hour drive.
-                                </p>
-
-                                <p>
-                                    Sigiriya Rock Fortress: Climb the Lion Rock for breathtaking views and explore ancient frescoes. (Visit duration: approx. 3 hours)
-                                </p>
-
-                                <p>
-                                    Lunch in Sigiriya.
-                                </p>
-
-                                <p>
-                                    Optional Village Tour: Experience traditional village life.
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Sigiriya.
-                                </p>
-
-                            </div>
-                            }
+                            {day4 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Visit <b>Nallur Kandaswamy Kovil</b> and Jaffna Fort.</p>
+                                    <p>Explore local culture, markets, and Jaffna Library.</p>
+                                    <p>Relax at Casuarina Beach.</p>
+                                    <p className="font-semibold">Overnight stay in Jaffna.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 5 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay5(!day5)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 5: Sigiriya to Kandy</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay5(!day5)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 5: Jaffna → Sigiriya</span>
                                 <span>{day5 ? "−" : "+"}</span>
                             </button>
-                            {day5 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Transfer to Kandy: Approx. 2.5-hour drive.
-                                </p>
-
-                                <p>
-                                    Temple of the Sacred Tooth Relic: Visit this UNESCO World Heritage Site. (Visit duration: approx. 1.5 hours)
-                                </p>
-
-                                <p>
-                                    Peradeniya Botanical Gardens: Enjoy a stroll through Sri Lanka’s largest botanical garden. (Visit duration: approx. 1.5 hours)
-                                </p>
-
-                                <p>
-                                    Lunch in Kandy.
-                                </p>
-
-                                <p>
-                                    Kandyan Cultural Show: Experience traditional dances and drumming performances in the evening. (Show duration: approx. 1 hour)
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Kandy.
-                                </p>
-
-                            </div>
-                            }
+                            {day5 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Long scenic transfer to Sigiriya.</p>
+                                    <p>Relax and village surroundings experience.</p>
+                                    <p className="font-semibold">Overnight stay in Sigiriya.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 6 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay6(!day6)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 6: Explore Kandy</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay6(!day6)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 6: Sigiriya Rock Fortress</span>
                                 <span>{day6 ? "−" : "+"}</span>
                             </button>
-                            {day6 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast at Hotel.
-                                </p>
-
-                                <p>
-                                    Tea Factory Tour: Experience the tea-making process with tasting sessions. (Visit duration: approx. 1 hour)
-                                </p>
-
-                                <p>
-                                    Explore Kandy City: Free time for shopping or visiting local markets.
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Kandy.
-                                </p>
-
-                            </div>
-                            }
+                            {day6 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Climb <b>Sigiriya Rock Fortress</b>.</p>
+                                    <p>Optional village tour and cultural experience.</p>
+                                    <p className="font-semibold">Overnight stay in Sigiriya.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 7 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay7(!day7)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 7: Kandy to Nuwara Eliya</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay7(!day7)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 7: Sigiriya → Kandy</span>
                                 <span>{day7 ? "−" : "+"}</span>
                             </button>
-                            {day7 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Transfer to Nuwara Eliya: Approx. 2-hour scenic drive through hill country.
-                                </p>
-
-                                <p>
-                                    Visit a Tea Plantation: Learn about tea production and enjoy tasting. (Visit duration: approx. 1 hour)
-                                </p>
-
-                                <p>
-                                    Gregory Lake: Relax by the lake or enjoy optional activities like boating. (Visit duration: approx. 1 hour)
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Nuwara Eliya.
-                                </p>
-
-                            </div>
-                            }
+                            {day7 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Visit <b>Divurumpola Temple</b> – Site of Sita’s Agni Pariksha.</p>
+                                    <p>Arrive in Kandy and visit Temple of Tooth Relic.</p>
+                                    <p className="font-semibold">Overnight stay in Kandy.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 8 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay8(!day8)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 8: Nuwara Eliya to Galle or Mirissa</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay8(!day8)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 8: Kandy → Nuwara Eliya (Seetha Amman Temple & Ashok Vatika)</span>
                                 <span>{day8 ? "−" : "+"}</span>
                             </button>
-                            {day8 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Transfer to Galle or Mirissa: Approx. 5-hour drive.
-                                </p>
-
-                                <p>
-                                    Lunch in Galle/Mirissa.
-                                </p>
-
-                                <p>
-                                    Explore Galle Fort: Visit this UNESCO World Heritage Site with its colonial architecture and lighthouse. (Visit duration: approx. 2 hours)
-                                </p>
-
-                                <p>
-                                    Relax at the Beach: Spend the afternoon enjoying the beach in Mirissa or Galle.
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Galle or Mirissa.
-                                </p>
-
-                            </div>
-                            }
+                            {day8 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Visit <b>Seetha Amman Temple</b> – Believed site of Sita’s captivity.</p>
+                                    <p>Explore <b>Hakgala Botanical Garden (Ashok Vatika)</b>.</p>
+                                    <p>Continue to Nuwara Eliya hill country.</p>
+                                    <p className="font-semibold">Overnight stay in Nuwara Eliya.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 9 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay9(!day9)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 9: Explore the South Coast</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay9(!day9)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 9: Ravana Falls → Kataragama → South Coast</span>
                                 <span>{day9 ? "−" : "+"}</span>
                             </button>
-                            {day9 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast at Hotel.
-                                </p>
-
-                                <p>
-                                    Activities in Mirissa: Optional whale watching tour (subject to season) or relax on the beach.
-                                </p>
-
-                                <p>
-                                    Visit Unawatuna Beach: Explore the popular beach and enjoy water sports. (Visit duration: flexible)
-                                </p>
-
-                                <p>
-                                    Lunch in Mirissa/Galle.
-                                </p>
-
-                                <p>
-                                    Free Time for Exploration: Shopping or relaxing by the beach.
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Galle or Mirissa.
-                                </p>
-
-                            </div>
-                            }
+                            {day9 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Visit <b>Ravana Falls & Ravana Cave (Ella)</b>.</p>
+                                    <p>Visit <b>Kataragama Temple</b> – Sacred pilgrimage site.</p>
+                                    <p>Travel to southern beach area.</p>
+                                    <p className="font-semibold">Overnight stay in Mirissa / Galle.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 10 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay10(!day10)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay10(!day10)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
                                 <span>Day 10: Departure from Colombo</span>
                                 <span>{day10 ? "−" : "+"}</span>
                             </button>
-                            {day10 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Transfer to Colombo Airport for Departure: Approx. 2.5-hour drive.
-                                </p>
-
-                            </div>
-                            }
+                            {day10 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Transfer to Colombo Airport for departure.</p>
+                                </div>
+                            )}
                         </div>
 
                     </div>
@@ -510,14 +330,28 @@ function RamayanaTour() {
                                     style={{ border: 0 }}
                                     loading="lazy"
                                     allowFullScreen
-                                    src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyAqRwvWMQJltZhUvQ6LV0Kw0m-kRYwUBYw&origin=Colombo,Sri+Lanka&destination=Colombo,Sri+Lanka&waypoints=Negombo,Sri+Lanka|Wilpattu+National+Park,Sri+Lanka|Anuradhapura,Sri+Lanka|Sigiriya,Sri+Lanka|Kandy,Sri+Lanka|Nuwara+Eliya,Sri+Lanka|Galle,Sri+Lanka|Mirissa,Sri+Lanka&avoid=tolls|highways"
+                                    src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyDZqfXy1xcje1qgbyaF-Kb_qoRtUJc_lik
+                                    &origin=Colombo,Sri+Lanka
+                                    &destination=Colombo,Sri+Lanka
+                                    &waypoints=Kelaniya+Temple,Sri+Lanka|
+                                    Munneswaram+Temple,Sri+Lanka|
+                                    Wilpattu+National+Park,Sri+Lanka|
+                                    Jaffna,Sri+Lanka|
+                                    Sigiriya,Sri+Lanka|
+                                    Kandy,Sri+Lanka|
+                                    Seetha+Amman+Temple+Nuwara+Eliya,Sri+Lanka|
+                                    Hakgala+Botanical+Garden,Sri+Lanka|
+                                    Ravana+Falls+Ella,Sri+Lanka|
+                                    Kataragama+Temple,Sri+Lanka|
+                                    Mirissa,Sri+Lanka
+                                    &avoid=tolls|highways"
                                 ></iframe>
                             </div>
 
                             {/* Route Info */}
                             <div className="route-info w-full h-[100px] lg:w-[300px] flex flex-col items-start gap-3 rounded-lg bg-gray-100 p-5 text-lg shadow">
-                                <p><strong>Distance:</strong> 915 km</p>
-                                <p><strong>Duration:</strong> 24 hr</p>
+                                <p><strong>Distance:</strong> ~1,250 km</p>
+                                <p><strong>Duration:</strong> 10 Days</p>
                             </div>
 
                         </div>
@@ -603,17 +437,17 @@ function RamayanaTour() {
 
                         <div className="flex flex-wrap justify-start gap-3">
                             {[
-                                "Colombo",
-                                "Negombo",
-                                "Wilpattu National Park",
-                                "Anuradhapura",
+                                "Kelaniya Temple",
+                                "Munneswaram Temple",
+                                "Wilpattu Safari",
+                                "Jaffna",
                                 "Sigiriya",
                                 "Kandy",
-                                "Nuwara Eliya",
-                                "Ella",
-                                "Galle",
-                                "Mirissa",
-                                "South Coast"
+                                "Seetha Amman Temple (Nuwara Eliya)",
+                                "Hakgala (Ashok Vatika)",
+                                "Ravana Falls",
+                                "Kataragama",
+                                "South Coast (Mirissa)"
                             ].map((place, i) => (
                                 <span
                                     key={i}

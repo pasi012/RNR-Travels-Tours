@@ -5,12 +5,12 @@ import WhatsApp from "../../assets/whatsapp.png";
 
 import { useNavigate } from "react-router-dom";
 
-import aboutHero from "../../assets/Toyota KDH Highroof 1.jpeg";
+import aboutHero from "../../assets/ecoTrail-hero.jpg";
 
-import dhamma from "../../assets/adamPeak-1.jpg";
-import sigiriya from "../../assets/adamPeak-2.jpg";
-import kandy from "../../assets/battala-1.jpg";
-import temple from "../../assets/negombo-1.jpg";
+import dhamma from "../../assets/place19.jpg";
+import sigiriya from "../../assets/cable.jpg";
+import kandy from "../../assets/oruwa.jpg";
+import temple from "../../assets/ella-3.jpg";
 
 function NatureAndAdventureTour() {
 
@@ -27,6 +27,7 @@ function NatureAndAdventureTour() {
     const [day5, setDay5] = useState(false);
     const [day6, setDay6] = useState(false);
     const [day7, setDay7] = useState(false);
+    const [day8, setDay8] = useState(false);
 
     useEffect(() => {
         AOS.init({ duration: 1000, once: true });
@@ -48,14 +49,14 @@ function NatureAndAdventureTour() {
                         data-aos="fade-up"
                         className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl font-extrabold leading-tight"
                     >
-                        7 Days of Sri Lanka Tour
+                        Nature & Adventure Tour
                     </h1>
                     <p
                         data-aos="fade-up"
                         data-aos-delay="150"
                         className="mt-4 sm:mt-6 max-w-full sm:max-w-2xl md:max-w-3xl text-sm sm:text-base md:text-lg"
                     >
-                        Experience the heart of Sri Lanka through its culture and heritage.
+                        Experience the wild beauty and thrilling adventures of Sri Lanka’s landscapes.
                     </p>
                 </div>
             </section>
@@ -69,7 +70,13 @@ function NatureAndAdventureTour() {
                         data-aos-delay="150"
                         className="mx-auto mt-6 max-w-4xl text-gray-600 leading-relaxed"
                     >
-                        This 7-day journey showcases the best of Sri Lanka’s cultural, scenic, and wildlife attractions. Begin your adventure in Sigiriya, where you’ll climb the Lion Rock for panoramic views. In Kandy, discover the sacred Temple of the Tooth and witness traditional Kandyan dances. Travel through the lush tea plantations of Nuwara Eliya and enjoy a scenic train ride to Ella, where breathtaking views and the iconic Nine Arches Bridge await. Explore Yala National Park on a thrilling safari, spotting elephants and leopards in their natural habitat. Finally, relax in the charming coastal town of Galle, exploring its historic fort and scenic views. This tour is perfect for travelers seeking a blend of culture, nature, and adventure in Sri Lanka.
+                        This 8-day Nature & Adventure Tour highlights the best of Sri Lanka’s culture, scenery, and wildlife.
+
+                        Begin in Sigiriya with a climb up the iconic Lion Rock for stunning panoramic views. Continue to Kandy to visit the sacred Temple of the Tooth and enjoy traditional Kandyan dance performances. Travel through the misty tea plantations of Nuwara Eliya before taking a scenic train ride to Ella, known for its breathtaking landscapes and the famous Nine Arches Bridge.
+
+                        Head into the wild with a safari at Yala National Park, where you may spot elephants, leopards, and other exotic wildlife in their natural habitat. End your journey in the coastal city of Galle, exploring its historic Dutch Fort and relaxing seaside views.
+
+                        Perfect for travelers seeking a balanced mix of adventure, culture, and nature in Sri Lanka.
                     </p>
 
                     {/* Duration Bar */}
@@ -82,7 +89,7 @@ function NatureAndAdventureTour() {
                             <span className="text-3xl">📅</span>
                             <div className="text-left">
                                 <p className="text-sm uppercase tracking-widest">Duration</p>
-                                <p className="text-xl font-bold">7 Days / 6 Nights</p>
+                                <p className="text-xl font-bold">8 Days / 7 Nights</p>
                             </div>
                         </div>
                     </div>
@@ -137,227 +144,140 @@ function NatureAndAdventureTour() {
 
                         {/* ================= DAY 1 ================= */}
                         <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button
-                                onClick={() => setDay1(!day1)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 1: Arrival in Colombo & Transfer to Sigiriya</span>
+                            <button onClick={() => setDay1(!day1)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 1: Arrival in Colombo & Pinnawala Elephant Experience</span>
                                 <span>{day1 ? "−" : "+"}</span>
                             </button>
 
                             {day1 && (
                                 <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
-                                    <p>
-                                        Arrival: Meet and greet at Colombo Airport.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Sigiriya: Approx. 4-hour drive.
-                                    </p>
-
+                                    <p>Arrival at Bandaranaike International Airport.</p>
+                                    <p>Visit Pinnawala Elephant Orphanage (feeding & bathing elephants).</p>
+                                    <p>Transfer to Sigiriya.</p>
                                     <p className="font-semibold">Overnight stay in Sigiriya.</p>
-
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 2 ================= */}
                         <div data-aos="fade-up" data-aos-delay="150" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button
-                                onClick={() => setDay2(!day2)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 2: Explore Sigiriya & Transfer to Kandy</span>
+                            <button onClick={() => setDay2(!day2)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 2: Sigiriya Rock & Minneriya Elephant Safari</span>
                                 <span>{day2 ? "−" : "+"}</span>
                             </button>
 
                             {day2 && (
                                 <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
-                                    <p>
-                                        Breakfast at Hotel.
-                                    </p>
-
-                                    <p>
-                                        Sigiriya Rock Fortress: Climb the Lion Rock for stunning views and explore ancient frescoes. (Visit duration: approx. 3 hours)
-                                    </p>
-
-                                    <p>
-                                        Lunch in Sigiriya.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Kandy: Approx. 2.5-hour drive.
-                                    </p>
-
-                                    <p>
-                                        Kandyan Cultural Show: Experience traditional Kandyan dances and drumming performances. (Show duration: approx. 1 hour)
-                                    </p>
-
-                                    <p className="font-semibold">Overnight stay in Kandy.</p>
-
+                                    <p>Climb Sigiriya Lion Rock Fortress.</p>
+                                    <p>Optional village safari experience.</p>
+                                    <p>Evening Minneriya / Kaudulla Jeep Safari (Elephant Gathering).</p>
+                                    <p className="font-semibold">Overnight stay in Sigiriya.</p>
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 3 ================= */}
-                        <div
-                            data-aos="fade-up"
-                            data-aos-delay="300"
-                            className="overflow-hidden rounded-lg border bg-white shadow"
-                        >
-                            <button
-                                onClick={() => setDay3(!day3)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 3: Explore Kandy and Transfer to Nuwara Eliya</span>
+                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay3(!day3)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 3: Sigiriya → Kandy Cultural & Rainforest Adventure</span>
                                 <span>{day3 ? "−" : "+"}</span>
                             </button>
 
                             {day3 && (
-                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
-
-                                    <p>
-                                        Breakfast at Hotel.
-                                    </p>
-
-                                    <p>
-                                        Temple of the Sacred Tooth Relic: Visit this UNESCO World Heritage Site. (Visit duration: approx. 1.5 hours)
-                                    </p>
-
-                                    <p>
-                                        Peradeniya Botanical Gardens: Walk through Sri Lanka’s largest botanical garden. (Visit duration: approx. 1.5 hours)
-                                    </p>
-
-                                    <p>
-                                        Lunch in Kandy.
-                                    </p>
-
-                                    <p>
-                                        Scenic Drive to Nuwara Eliya: Approx. 2.5-hour drive.
-                                    </p>
-
-                                    <p className="font-semibold text-[#0A3A5E]">
-                                        Overnight stay in Nuwara Eliya.
-                                    </p>
-
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Visit Dambulla Cave Temple en route.</p>
+                                    <p>Stop at spice garden experience.</p>
+                                    <p>White-water rafting in Kitulgala (adventure activity).</p>
+                                    <p>Temple of Tooth Relic & Kandy Lake.</p>
+                                    <p className="font-semibold">Overnight stay in Kandy.</p>
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 4 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay4(!day4)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 4: Train Ride from Nuwara Eliya to Ella</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay4(!day4)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 4: Kandy → Nuwara Eliya (Tea Trails & Waterfalls)</span>
                                 <span>{day4 ? "−" : "+"}</span>
                             </button>
-                            {day4 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Scenic Train Ride to Ella: Board a train from Nuwara Eliya to Ella, enjoying stunning views of the lush hill country. (Journey duration: approx. 3 hours)
-                                </p>
-
-                                <p>
-                                    Driver Pick-Up: Your driver will meet you at Ella Station with your luggage.
-                                </p>
-
-                                <p>
-                                    Nine Arches Bridge: Visit the famous bridge for photos and scenic views. (Visit duration: approx. 1 hour)
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Ella.
-                                </p>
-
-                            </div>
-                            }
+                            {day4 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Visit Ramboda Falls.</p>
+                                    <p>Tea plantation & factory tour.</p>
+                                    <p>Horton Plains optional trek (World’s End).</p>
+                                    <p>Explore Nuwara Eliya highlands.</p>
+                                    <p className="font-semibold">Overnight stay in Nuwara Eliya.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 5 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay5(!day5)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 5: Ella to Yala</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay5(!day5)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 5: Scenic Train → Ella Adventure Hub</span>
                                 <span>{day5 ? "−" : "+"}</span>
                             </button>
-                            {day5 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast at Hotel.
-                                </p>
-
-                                <p>
-                                    Little Adam’s Peak: Enjoy a light hike with scenic views of Ella’s lush landscapes. (Hike duration: approx. 1.5 hours)
-                                </p>
-
-                                <p>
-                                    Lunch in Ella.
-                                </p>
-
-                                <p>
-                                    Transfer to Yala: Approx. 2.5-hour drive.
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Yala.
-                                </p>
-
-                            </div>
-                            }
+                            {day5 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Scenic train ride to Ella.</p>
+                                    <p>Hike Little Adam’s Peak.</p>
+                                    <p>Nine Arches Bridge visit.</p>
+                                    <p>Optional zipline adventure in Ella.</p>
+                                    <p className="font-semibold">Overnight stay in Ella.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 6 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay6(!day6)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 6: Yala Safari & Transfer to Galle</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay6(!day6)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 6: Ella → Udawalawe Safari Experience</span>
                                 <span>{day6 ? "−" : "+"}</span>
                             </button>
-                            {day6 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Early Morning Safari: Embark on a jeep safari in Yala National Park to spot elephants, leopards, and other wildlife. (Safari duration: approx. 3 hours)
-                                </p>
-
-                                <p>
-                                    Return to Hotel for Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Drive to Galle: Approx. 3-hour drive.
-                                </p>
-
-                                <p>
-                                    Lunch en route.
-                                </p>
-
-                                <p>
-                                    Galle Fort: Explore this UNESCO World Heritage Site with colonial architecture, shops, and coastal views. (Visit duration: approx. 1.5 hours)
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Galle.
-                                </p>
-
-                            </div>
-                            }
+                            {day6 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Morning travel via scenic route.</p>
+                                    <p>Udawalawe National Park Jeep Safari (wild elephants).</p>
+                                    <p>Optional elephant transit home visit.</p>
+                                    <p className="font-semibold">Overnight stay near Udawalawe.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 7 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay7(!day7)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 7: Departure from Colombo</span>
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay7(!day7)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 7: Galle → Mirissa Whale Watching & Bentota Water Sports</span>
                                 <span>{day7 ? "−" : "+"}</span>
                             </button>
-                            {day7 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Transfer to Colombo Airport for Departure.
-                                </p>
+                            {day7 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Morning whale watching safari in Mirissa.</p>
+                                    <p>Visit Galle Fort (UNESCO heritage site).</p>
+                                    <p>Beach relaxation & snorkeling.</p>
+                                    <p>Bentota water sports (jet ski / banana boat / river safari).</p>
+                                    <p className="font-semibold">Overnight stay in Galle / Bentota.</p>
+                                </div>
+                            )}
+                        </div>
 
-                            </div>
-                            }
+                        {/* ================= DAY 8 ================= */}
+                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay8(!day8)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 8: Departure from Colombo</span>
+                                <span>{day8 ? "−" : "+"}</span>
+                            </button>
+
+                            {day8 && (
+                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Transfer to Colombo Airport.</p>
+                                    <p>End of adventure tour with unforgettable safari experiences.</p>
+                                </div>
+                            )}
                         </div>
 
                     </div>
@@ -365,7 +285,7 @@ function NatureAndAdventureTour() {
             </section>
 
             {/* ================= ROUTE MAP ================= */}
-            <section className="bg-white -py-2">
+            <section className="bg-white py-10">
                 <div className="mx-auto max-w-7xl px-6">
 
                     <div
@@ -389,18 +309,14 @@ function NatureAndAdventureTour() {
                                     style={{ border: 0 }}
                                     loading="lazy"
                                     allowFullScreen
-                                    src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyAqRwvWMQJltZhUvQ6LV0Kw0m-kRYwUBYw
-                                    &origin=Colombo,Sri+Lanka
-                                    &destination=Colombo,Sri+Lanka
-                                    &waypoints=Sigiriya,Sri+Lanka|Kandy,Sri+Lanka|Nuwara+Eliya,Sri+Lanka|Ella,Sri+Lanka|Yala,Sri+Lanka|Galle,Sri+Lanka
-                                    &avoid=tolls|highways">
-                                </iframe>
+                                    src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyDZqfXy1xcje1qgbyaF-Kb_qoRtUJc_lik&origin=Bandaranaike+International+Airport+Colombo+Sri+Lanka&destination=Colombo+Sri+Lanka&waypoints=Pinnawala+Elephant+Orphanage+Sri+Lanka|Sigiriya+Sri+Lanka|Minneriya+National+Park+Sri+Lanka|Kandy+Sri+Lanka|Kitulgala+Sri+Lanka|Nuwara+Eliya+Sri+Lanka|Ella+Sri+Lanka|Udawalawe+National+Park+Sri+Lanka|Mirissa+Sri+Lanka|Galle+Fort+Sri+Lanka&avoid=tolls|highways"
+                                />
                             </div>
 
                             {/* Route Info */}
-                            <div className="route-info w-full h-[100px] lg:w-[300px] flex flex-col items-start gap-3 rounded-lg bg-gray-100 p-5 text-lg shadow">
-                                <p><strong>Distance:</strong> 635 km</p>
-                                <p><strong>Duration:</strong> 19 hr</p>
+                            <div className="route-info w-full h-[120px] lg:w-[320px] flex flex-col items-start gap-2 rounded-lg bg-gray-100 p-5 text-lg shadow">
+                                <p><strong>Distance:</strong> ~850 km</p>
+                                <p><strong>Duration:</strong> 7–8 Days Tour Route</p>
                             </div>
 
                         </div>
@@ -492,7 +408,7 @@ function NatureAndAdventureTour() {
                                 "Nuwara Eliya",
                                 "Ella",
                                 "Yala",
-                                "Galle"
+                                "Minneriya"
                             ].map((place, i) => (
                                 <span
                                     key={i}

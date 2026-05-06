@@ -16,38 +16,74 @@ function CustomTourPackages() {
     const [showForm, setShowForm] = useState(false);
 
     const [formData, setFormData] = useState({
-        name: "",
+        firstName: "",
+        lastName: "",
+        country: "",
+        email: "",
+        code: "",
         phone: "",
-        date: "",
+        whatsapp: "",
+        arrivalDate: "",
         pickup: "",
-        destination: "",
-        message: ""
+        departureDate: "",
+        pax: "",
+        children: "",
+        hotel: "",
+        rooms: "",
+        budget: "",
+        interests: [],
+        tourType: "",
+        message: "",
     });
 
     const handleChange = (e) => {
+        const { name, value } = e.target;
+
         setFormData({
             ...formData,
-            [e.target.name]: e.target.value
+            [name]: value,
         });
     };
 
-    const sendWhatsApp = () => {
-        const { name, phone, date, pickup, destination, message } = formData;
+    const handleCheckbox = (e) => {
+        const { value, checked } = e.target;
 
-        if (!name || !phone || !date || !pickup || !destination) {
-            alert("Please fill all required fields!");
-            return;
+        if (checked) {
+            setFormData({
+                ...formData,
+                interests: [...formData.interests, value],
+            });
+        } else {
+            setFormData({
+                ...formData,
+                interests: formData.interests.filter((i) => i !== value),
+            });
         }
+    };
 
-        const text = `*New Tour Booking Request* 🚐
+    const sendWhatsApp = () => {
+        const text = `*New Custom Tour Request* 🚐
 
-                Name: ${name}
-                Phone: ${phone}
-                Date: ${date}
-                Pickup: ${pickup}
-                Destination: ${destination}
+        Name: ${formData.firstName} ${formData.lastName}
+        Country: ${formData.country}
+        Email: ${formData.email}
+        Phone: ${formData.code} ${formData.phone}
+        WhatsApp: ${formData.whatsapp}
 
-                Message: ${message}`;
+        Arrival: ${formData.arrivalDate}
+        Departure: ${formData.departureDate}
+        Pickup: ${formData.pickup}
+
+        Pax: ${formData.pax}
+        Children: ${formData.children}
+        Rooms: ${formData.rooms}
+        Hotel: ${formData.hotel}
+        Budget: ${formData.budget}
+
+        Interests: ${formData.interests.join(", ")}
+        Tour Type: ${formData.tourType}
+
+        Message: ${formData.message}`;
 
         const url = `https://wa.me/94769245905?text=${encodeURIComponent(text)}`;
         window.open(url, "_blank");
@@ -66,7 +102,7 @@ function CustomTourPackages() {
 
                 <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 text-center text-white">
                     <h1 className="mb-4 text-4xl font-extrabold sm:text-5xl md:text-6xl">
-                        Custom Tour Packages
+                        Tailor-Made Tour
                     </h1>
                     <p className="max-w-2xl text-sm text-gray-200 sm:text-base">
                         Reliable Taxi & Tour Services Across Sri Lanka
@@ -74,182 +110,91 @@ function CustomTourPackages() {
                 </div>
             </section>
 
-            {/* ================= CUSTOM TOUR PACKAGES ================= */}
-            <section className="w-full bg-white py-16">
-                <div className="mx-auto max-w-7xl px-4 grid lg:grid-cols-3 gap-10">
+            {/* FORM */}
+            <section className="bg-gray-100 py-16 px-4">
+                <div className="max-w-6xl mx-auto bg-white p-8 rounded-lg shadow">
 
-                    {/* LEFT CONTENT */}
-                    <div className="lg:col-span-2" data-aos="fade-up">
-                        <h2 className="mb-2 text-3xl font-extrabold">
-                            Custom Tour Packages
-                        </h2>
-                        <p className="mb-6 text-sm text-gray-500">
-                            Customizing Your Travel is Up to You
-                        </p>
+                    <h2 className="text-3xl font-bold text-center mb-4">
+                        Tailor-Made Tours / Custom-Made Tours
+                    </h2>
 
-                        <p className="mb-6 text-gray-700 leading-relaxed">
-                            Sri Lanka is an amazing travel destination offering a wide range of places to visit.
-                            Besides cities like Colombo, Kandy and Galle, there are incredible outdoor landscapes
-                            and safari experiences in large elephant-filled national parks like Yala and Udawalawa.
-                            Sri Lanka is also a beach-lover’s paradise, ringed by some of the world’s most beautiful beaches.
-                        </p>
+                    <p className="text-center text-gray-600 mb-10">
+                        Fill this form and we’ll create your perfect Sri Lanka trip.
+                    </p>
 
-                        {/* SINGLE FEATURE IMAGE */}
-                        <div className="mb-8" data-aos="zoom-in">
-                            <img
-                                src={img}
-                                alt="Sri Lanka Custom Tour Packages"
-                                className="w-full h-full object-fill rounded-xl shadow-md"
-                            />
-                        </div>
+                    {/* PERSONAL INFO */}
+                    <h3 className="font-semibold mb-4">Personal Information</h3>
 
-                        {/* DESTINATION LIST */}
-                        <p className="mb-4 text-gray-700 font-semibold">
-                            Must-visit destinations in Sri Lanka:
-                        </p>
-                        <ul className="grid grid-cols-2 md:grid-cols-3 gap-2 text-sm text-gray-700 list-disc list-inside">
-                            <li>Ella</li>
-                            <li>Nine Arch Bridge</li>
-                            <li>Sigiriya</li>
-                            <li>Temple of the Tooth Relic</li>
-                            <li>Pinnawala Elephant Orphanage</li>
-                            <li>Trincomalee</li>
-                            <li>Yala National Park</li>
-                            <li>Arugam Bay</li>
-                            <li>Jaffna</li>
-                            <li>Adam’s Peak</li>
-                            <li>Nuwara Eliya</li>
-                            <li>Sinharaja Forest</li>
-                            <li>Udawalawa National Park</li>
-                            <li>Mirissa</li>
-                            <li>Anuradhapura</li>
-                            <li>Horton Plains</li>
-                            <li>Kandalama</li>
-                        </ul>
+                    <div className="grid md:grid-cols-4 gap-4 mb-6">
+                        <input name="firstName" placeholder="First Name" onChange={handleChange} className="input" />
+                        <input name="lastName" placeholder="Last Name" onChange={handleChange} className="input" />
+                        <input name="country" placeholder="Country" onChange={handleChange} className="input" />
+                        <input name="email" placeholder="Email" onChange={handleChange} className="input" />
 
-                        <p className="mt-6 text-gray-700">
-                            You can choose destinations wherever and whenever you want in Sri Lanka.
-                            We provide modern vehicles including passenger cars, luxury vans and experienced,
-                            licensed drivers to ensure a safe and comfortable journey.
-                        </p>
+                        <input name="code" placeholder="Country Code" onChange={handleChange} className="input" />
+                        <input name="phone" placeholder="Phone Number" onChange={handleChange} className="input" />
+                        <input name="whatsapp" placeholder="WhatsApp" onChange={handleChange} className="input" />
                     </div>
 
-                    {/* RIGHT CONTACT CARD */}
-                    <div
-                        className="rounded-xl border p-6 shadow-sm h-fit"
-                        data-aos="fade-left"
-                    >
-                        <h4 className="mb-4 text-lg font-bold">
-                            Quick Contact (24x7)
-                        </h4>
+                    {/* TOUR INFO */}
+                    <h3 className="font-semibold mb-4">Tour Information</h3>
 
-                        <p className="mb-2 font-semibold">
-                            RNR Travels & Tours
-                        </p>
+                    <div className="grid md:grid-cols-4 gap-4 mb-6">
+                        <input type="date" name="arrivalDate" onChange={handleChange} className="input" />
+                        <input name="pickup" placeholder="Pickup Location" onChange={handleChange} className="input" />
+                        <input type="date" name="departureDate" onChange={handleChange} className="input" />
+                        <input name="pax" placeholder="No of Pax" onChange={handleChange} className="input" />
 
-                        <ul className="space-y-2 text-sm text-gray-700">
-                            <li> Mobile: +94 76 924 5905</li>
-                        </ul>
+                        <input name="children" placeholder="Children" onChange={handleChange} className="input" />
+                        <input name="hotel" placeholder="Hotel Category" onChange={handleChange} className="input" />
+                        <input name="rooms" placeholder="Rooms" onChange={handleChange} className="input" />
+                        <input name="budget" placeholder="Budget" onChange={handleChange} className="input" />
+                    </div>
 
-                        <div className="mt-4 text-sm text-gray-700">
-                            <p>📧 rnrtravelsandtours@gmail.com</p>
-                            <p>🌐 rnrtravelsandtours.com</p>
-                        </div>
+                    {/* INTERESTS */}
+                    <h3 className="font-semibold mb-2">Interests</h3>
+                    <div className="flex flex-wrap gap-4 mb-6">
+                        {["Beach", "Adventure", "Culture", "Wildlife", "Relax"].map((item) => (
+                            <label key={item}>
+                                <input type="checkbox" value={item} onChange={handleCheckbox} /> {item}
+                            </label>
+                        ))}
+                    </div>
 
-                        <a
-                            onClick={() => setShowForm(true)}
-                            className="mb-2 cursor-pointer"
+                    {/* TOUR TYPE */}
+                    <h3 className="font-semibold mb-2">Tour Type</h3>
+                    <div className="flex gap-4 mb-6">
+                        {["Solo", "Couple", "Family", "Honeymoon"].map((type) => (
+                            <label key={type}>
+                                <input
+                                    type="radio"
+                                    name="tourType"
+                                    value={type}
+                                    onChange={handleChange}
+                                />{" "}
+                                {type}
+                            </label>
+                        ))}
+                    </div>
+
+                    {/* MESSAGE */}
+                    <textarea
+                        name="message"
+                        placeholder="Additional Requests"
+                        onChange={handleChange}
+                        className="w-full border p-3 rounded mb-6"
+                        rows={4}
+                    />
+
+                    {/* BUTTON */}
+                    <div className="text-center">
+                        <button
+                            onClick={sendWhatsApp}
+                            className="bg-teal-600 text-white px-8 py-3 rounded hover:bg-teal-700"
                         >
-                            <div className="flex items-center gap-2 bg-green-500 px-4 py-2 rounded-xl shadow-lg transition hover:scale-110">
-
-                                <span className="text-white font-medium hidden sm:block">
-                                    Book Now
-                                </span>
-
-                            </div>
-                        </a>
-
-                        {showForm && (
-                            <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 px-4">
-                                <div className="w-full max-w-md rounded-xl bg-white p-6 shadow-lg">
-
-                                    <h3 className="mb-4 text-xl font-bold text-center">
-                                        Book Your Tour 🚐
-                                    </h3>
-
-                                    <div className="space-y-3">
-
-                                        <input
-                                            type="text"
-                                            name="name"
-                                            placeholder="Your Name *"
-                                            className="w-full border p-2 rounded"
-                                            onChange={handleChange}
-                                        />
-
-                                        <input
-                                            type="tel"
-                                            name="phone"
-                                            placeholder="Phone Number *"
-                                            className="w-full border p-2 rounded"
-                                            onChange={handleChange}
-                                        />
-
-                                        <input
-                                            type="date"
-                                            name="date"
-                                            className="w-full border p-2 rounded"
-                                            onChange={handleChange}
-                                        />
-
-                                        <input
-                                            type="text"
-                                            name="pickup"
-                                            placeholder="Pickup Location *"
-                                            className="w-full border p-2 rounded"
-                                            onChange={handleChange}
-                                        />
-
-                                        <input
-                                            type="text"
-                                            name="destination"
-                                            placeholder="Destination *"
-                                            className="w-full border p-2 rounded"
-                                            onChange={handleChange}
-                                        />
-
-                                        <textarea
-                                            name="message"
-                                            placeholder="Additional Message"
-                                            className="w-full border p-2 rounded"
-                                            onChange={handleChange}
-                                        />
-
-                                    </div>
-
-                                    {/* Buttons */}
-                                    <div className="mt-5 flex gap-3">
-                                        <button
-                                            onClick={() => setShowForm(false)}
-                                            className="w-1/2 rounded bg-gray-300 py-2"
-                                        >
-                                            Cancel
-                                        </button>
-
-                                        <button
-                                            onClick={sendWhatsApp}
-                                            className="w-1/2 rounded bg-green-500 text-white py-2"
-                                        >
-                                            Send
-                                        </button>
-                                    </div>
-
-                                </div>
-                            </div>
-                        )}
-
+                            Submit
+                        </button>
                     </div>
-
                 </div>
             </section>
 

@@ -5,12 +5,12 @@ import WhatsApp from "../../assets/whatsapp.png";
 
 import { useNavigate } from "react-router-dom";
 
-import aboutHero from "../../assets/Toyota KDH Highroof 1.jpeg";
+import aboutHero from "../../assets/beach-hero.jpg";
 
-import dhamma from "../../assets/adamPeak-1.jpg";
-import sigiriya from "../../assets/adamPeak-2.jpg";
-import kandy from "../../assets/battala-1.jpg";
-import temple from "../../assets/negombo-1.jpg";
+import dhamma from "../../assets/place15.jpg";
+import sigiriya from "../../assets/relax-at-arugam-bay.jpg";
+import kandy from "../../assets/place22.jpg";
+import temple from "../../assets/battala-1.jpg";
 
 function CoastalAndBeachTour() {
 
@@ -49,14 +49,14 @@ function CoastalAndBeachTour() {
                         data-aos="fade-up"
                         className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl font-extrabold leading-tight"
                     >
-                        8 Days of Sri Lanka Tour
+                        Coastal & Beach Tour
                     </h1>
                     <p
                         data-aos="fade-up"
                         data-aos-delay="150"
                         className="mt-4 sm:mt-6 max-w-full sm:max-w-2xl md:max-w-3xl text-sm sm:text-base md:text-lg"
                     >
-                        Experience the heart of Sri Lanka through its culture and heritage.
+                        Experience the beauty of Sri Lanka’s coastline with golden beaches and tropical ocean views.
                     </p>
                 </div>
             </section>
@@ -70,13 +70,9 @@ function CoastalAndBeachTour() {
                         data-aos-delay="150"
                         className="mx-auto mt-6 max-w-4xl text-gray-600 leading-relaxed"
                     >
-                        Embark on an unforgettable 8-day journey through the vibrant landscapes and rich cultural heritage of Sri Lanka. This tour begins in Negombo, where you’ll relax on beautiful beaches before heading to Pinnawala to witness the majestic elephants at the Elephant Orphanage. Explore the ancient Dambulla Cave Temple and climb the iconic Sigiriya Rock Fortress, where breathtaking views await you.
-
-                        Immerse yourself in the charm of Kandy, home to the Temple of the Sacred Tooth Relic and stunning botanical gardens. Experience the lively Kandyan Cultural Show, showcasing traditional dances and drumming.
-
-                        Travel through lush tea plantations to Nuwara Eliya, where you can enjoy the serenity of Gregory Lake. Adventure awaits in Kitulgala, known for its thrilling white-water rafting on the Kelani River. Finally, unwind on the sandy shores of Bentota, where you can relax or partake in water sports.
-
-                        This tour is ideal for travelers seeking a perfect blend of culture, adventure, and relaxation, showcasing the best of Sri Lanka’s natural beauty and traditions.
+                        Enjoy an unforgettable 8-day beach escape along the stunning coast of Sri Lanka.
+                        Start in Negombo with relaxing beaches and sunset views, then head to Bentota for water sports and river cruises. Continue to Hikkaduwa for snorkeling and vibrant beach life, and visit Mirissa for whale watching and surfing.
+                        End your journey in Unawatuna, perfect for swimming, relaxing, and enjoying the tropical coastal atmosphere.
                     </p>
 
                     {/* Duration Bar */}
@@ -137,274 +133,142 @@ function CoastalAndBeachTour() {
                         data-aos="fade-up"
                         className="text-center text-3xl sm:text-4xl md:text-5xl lg:text-4xl font-extrabold leading-tight"
                     >
-                        Tour Itinerary
+                        Coastal & Beach Tour Itinerary
                     </h2>
 
                     <div className="mt-12 space-y-6">
 
                         {/* ================= DAY 1 ================= */}
-                        <div data-aos="fade-up" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button
-                                onClick={() => setDay1(!day1)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 1: Arrival in Colombo & Transfer to Negombo</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay1(!day1)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 1: Airport → Negombo</span>
                                 <span>{day1 ? "−" : "+"}</span>
                             </button>
 
                             {day1 && (
-                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
-                                    <p>
-                                        Arrival: Meet and greet at Colombo Airport.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Negombo: Approx. 30-minute drive.
-                                    </p>
-
-                                    <p>
-                                        Relax at Negombo Beach: Enjoy the beach and explore local markets.
-                                    </p>
-
+                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Welcome to Sri Lanka! Upon arrival, you will be greeted and transferred to Negombo.</p>
+                                    <p>Relax on the beach and enjoy the sunset after your journey.</p>
                                     <p className="font-semibold">Overnight stay in Negombo.</p>
-
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 2 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="150" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button
-                                onClick={() => setDay2(!day2)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 2: Negombo to Pinnawala & Dambulla</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay2(!day2)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 2: Negombo → Bentota</span>
                                 <span>{day2 ? "−" : "+"}</span>
                             </button>
 
                             {day2 && (
-                                <div className="space-y-4 px-6 py-6 text-gray-700 leading-relaxed">
-                                    <p>
-                                        Breakfast at Hotel.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Pinnawala: Approx. 1.5-hour drive.
-                                    </p>
-
-                                    <p>
-                                        Pinnawala Elephant Orphanage: Visit the orphanage to see elephants and learn about their conservation. (Visit duration: approx. 2 hours)
-                                    </p>
-
-                                    <p>
-                                        Lunch in Pinnawala.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Dambulla: Approx. 1-hour drive.
-                                    </p>
-
-                                    <p>
-                                        Dambulla Cave Temple: Explore the ancient rock temple with stunning murals and statues. (Visit duration: approx. 1.5 hours)
-                                    </p>
-
-                                    <p className="font-semibold">Overnight stay in Dambulla / Sigiriya.</p>
-
+                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>After breakfast, travel down the coast to Bentota.</p>
+                                    <p>Enjoy river safari at Madu River and visit a turtle hatchery.</p>
+                                    <p>Relax on Bentota’s golden beaches.</p>
+                                    <p className="font-semibold">Overnight stay in Bentota.</p>
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 3 ================= */}
-                        <div
-                            data-aos="fade-up"
-                            data-aos-delay="300"
-                            className="overflow-hidden rounded-lg border bg-white shadow"
-                        >
-                            <button
-                                onClick={() => setDay3(!day3)}
-                                className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]"
-                            >
-                                <span>Day 3: Dambulla to Sigiriya & Transfer to Kandy</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay3(!day3)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 3: Bentota → Galle → Unawatuna</span>
                                 <span>{day3 ? "−" : "+"}</span>
                             </button>
 
                             {day3 && (
                                 <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
-
-                                    <p>
-                                        Breakfast at Hotel.
-                                    </p>
-
-                                    <p>
-                                        Sigiriya Rock Fortress: Climb the Lion Rock for breathtaking views and explore ancient frescoes. (Visit duration: approx. 3 hours)
-                                    </p>
-
-                                    <p>
-                                        Lunch in Sigiriya.
-                                    </p>
-
-                                    <p>
-                                        Transfer to Kandy: Approx. 2.5-hour drive.
-                                    </p>
-
-                                    <p className="font-semibold text-[#0A3A5E]">
-                                        Overnight stay in Kandy.
-                                    </p>
-
+                                    <p>Proceed to Galle and explore the famous Dutch Fort (UNESCO site).</p>
+                                    <p>Walk along cobbled streets, lighthouse, and views.</p>
+                                    <p>Continue to Unawatuna for beach relaxation.</p>
+                                    <p className="font-semibold">Overnight stay in Unawatuna.</p>
                                 </div>
                             )}
                         </div>
 
                         {/* ================= DAY 4 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay4(!day4)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 4: Explore Kandy</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay4(!day4)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 4: Unawatuna → Mirissa</span>
                                 <span>{day4 ? "−" : "+"}</span>
                             </button>
-                            {day4 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast at Hotel.
-                                </p>
-
-                                <p>
-                                    Temple of the Sacred Tooth Relic: Visit this UNESCO World Heritage Site. (Visit duration: approx. 1.5 hours)
-                                </p>
-
-                                <p>
-                                    Peradeniya Botanical Gardens: Enjoy a stroll through Sri Lanka’s largest botanical garden. (Visit duration: approx. 1.5 hours)
-                                </p>
-
-                                <p>
-                                    Lunch in Kandy.
-                                </p>
-
-                                <p>
-                                    Kandyan Cultural Show: Experience traditional dances and drumming performances in the evening. (Show duration: approx. 1 hour)
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Kandy.
-                                </p>
-
-                            </div>
-                            }
+                            {day4 && (
+                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Travel to Mirissa, one of Sri Lanka’s most beautiful beaches.</p>
+                                    <p>Optional whale watching tour (seasonal).</p>
+                                    <p>Enjoy beach time, surfing, or relaxing by the sea.</p>
+                                    <p className="font-semibold">Overnight stay in Mirissa.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 5 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay5(!day5)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 5: Kandy to Nuwara Eliya</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay5(!day5)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 5: Mirissa → Yala</span>
                                 <span>{day5 ? "−" : "+"}</span>
                             </button>
-                            {day5 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Tea Plantation and Factory Tour: Learn about the tea-making process and enjoy a tasting session. (Visit duration: approx. 1 hour)
-                                </p>
-
-                                <p>
-                                    Transfer to Nuwara Eliya: Approx. 2-hour scenic drive through the hill country.
-                                </p>
-
-                                <p>
-                                    Gregory Lake: Relax by the lake or enjoy optional activities like boating. (Visit duration: approx. 1 hour)
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Nuwara Eliya.
-                                </p>
-
-                            </div>
-                            }
+                            {day5 && (
+                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Proceed to Yala National Park.</p>
+                                    <p>Enjoy an exciting jeep safari to spot leopards, elephants, and wildlife.</p>
+                                    <p className="font-semibold">Overnight stay near Yala.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 6 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay6(!day6)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 6: Nuwara Eliya to Kitulgala</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay6(!day6)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 6: Yala → Tangalle</span>
                                 <span>{day6 ? "−" : "+"}</span>
                             </button>
-                            {day6 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast at Hotel.
-                                </p>
-
-                                <p>
-                                    Visit to a Tea Estate: Experience the beauty of lush tea gardens. (Visit duration: approx. 1 hour)
-                                </p>
-
-                                <p>
-                                    Transfer to Kitulgala: Approx. 2-hour drive.
-                                </p>
-
-                                <p>
-                                    Optional White Water Rafting: Experience the thrill of rafting on the Kelani River (subject to water levels). (Duration: approx. 2 hours).
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Kithulgala.
-                                </p>
-
-                            </div>
-                            }
+                            {day6 && (
+                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Travel to Tangalle, known for its untouched beaches.</p>
+                                    <p>Relax, swim, or enjoy a peaceful beach day.</p>
+                                    <p className="font-semibold">Overnight stay in Tangalle.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 7 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay7(!day7)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 7: Kitulgala to Bentota</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay7(!day7)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 7: Tangalle → Arugam Bay</span>
                                 <span>{day7 ? "−" : "+"}</span>
                             </button>
-                            {day7 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Breakfast and Check Out.
-                                </p>
-
-                                <p>
-                                    Explore Kitulgala: Enjoy a morning nature walk or visit local attractions.
-                                </p>
-
-                                <p>
-                                    Transfer to Bentota: Approx. 2.5-hour drive.
-                                </p>
-
-                                <p>
-                                    Madu River Safari: Enjoy a boat ride along the Madu River, exploring mangroves and small islands. (Safari duration: approx. 1.5 hours)
-                                </p>
-
-                                <p>
-                                    Relax at Bentota Beach: Spend the afternoon enjoying the beach or optional water sports. (Relaxation duration: flexible)
-                                </p>
-
-                                <p className="font-semibold text-[#0A3A5E]">
-                                    Overnight stay in Bentota.
-                                </p>
-
-                            </div>
-                            }
+                            {day7 && (
+                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>After breakfast, travel to Arugam Bay on the east coast.</p>
+                                    <p>Relax on the beach and enjoy the laid-back surfing atmosphere.</p>
+                                    <p>Sunset at Arugam Bay beach.</p>
+                                    <p className="font-semibold">Overnight stay in Arugam Bay.</p>
+                                </div>
+                            )}
                         </div>
 
                         {/* ================= DAY 8 ================= */}
-                        <div data-aos="fade-up" data-aos-delay="300" className="overflow-hidden rounded-lg border bg-white shadow">
-                            <button onClick={() => setDay8(!day8)} className="flex w-full items-center justify-between bg-gray-100 px-6 py-5 text-left font-semibold text-[#0A3A5E]">
-                                <span>Day 8: Departure from Colombo</span>
+                        <div className="overflow-hidden rounded-lg border bg-white shadow">
+                            <button onClick={() => setDay8(!day8)} className="flex w-full justify-between bg-gray-100 px-6 py-5 font-semibold text-[#0A3A5E]">
+                                <span>Day 8: Arugam Bay → Colombo → Departure</span>
                                 <span>{day8 ? "−" : "+"}</span>
                             </button>
-                            {day8 && <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
 
-                                <p>
-                                    Transfer to Colombo Airport for Departure: Approx. 2-hour drive.
-                                </p>
-
-                            </div>
-                            }
+                            {day8 && (
+                                <div className="space-y-5 px-6 py-6 text-gray-700 leading-relaxed">
+                                    <p>Early morning transfer from Arugam Bay to Colombo.</p>
+                                    <p>Optional short city tour or shopping in Colombo.</p>
+                                    <p>Proceed to Bandaranaike International Airport for departure.</p>
+                                    <p className="font-semibold">End of Tour.</p>
+                                </div>
+                            )}
                         </div>
 
                     </div>
@@ -436,10 +300,10 @@ function CoastalAndBeachTour() {
                                     style={{ border: 0 }}
                                     loading="lazy"
                                     allowFullScreen
-                                    src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyAqRwvWMQJltZhUvQ6LV0Kw0m-kRYwUBYw
+                                    src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyDZqfXy1xcje1qgbyaF-Kb_qoRtUJc_lik
                                     &origin=Colombo,Sri+Lanka
                                     &destination=Colombo,Sri+Lanka
-                                    &waypoints=Negombo,Sri+Lanka|Pinnawala,Sri+Lanka|Dambulla,Sri+Lanka|Sigiriya,Sri+Lanka|Kandy,Sri+Lanka|Nuwara+Eliya,Sri+Lanka|Kitulgala,Sri+Lanka|Bentota,Sri+Lanka
+                                    &waypoints=Negombo,Sri+Lanka|Bentota,Sri+Lanka|Galle,Sri+Lanka|Unawatuna,Sri+Lanka|Mirissa,Sri+Lanka|Yala,Sri+Lanka|Tangalle,Sri+Lanka|Arugam+Bay,Sri+Lanka
                                     &avoid=tolls|highways">
                                 </iframe>
                             </div>
@@ -535,13 +399,13 @@ function CoastalAndBeachTour() {
                             {[
                                 "Colombo",
                                 "Negombo",
-                                "Pinnawala",
-                                "Dambulla",
-                                "Sigiriya",
-                                "Kandy",
-                                "Nuwara Eliya",
-                                "Kitulgala",
-                                "Bentota"
+                                "Bentota",
+                                "Galle",
+                                "Unawatuna",
+                                "Mirissa",
+                                "Yala",
+                                "Tangalle",
+                                "Arugam Bay"
                             ].map((place, i) => (
                                 <span
                                     key={i}

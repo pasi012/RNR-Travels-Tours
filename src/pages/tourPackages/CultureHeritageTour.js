@@ -455,7 +455,7 @@ function CultureHeritageTour() {
                                     style={{ border: 0 }}
                                     loading="lazy"
                                     allowFullScreen
-                                    src={`https://www.google.com/maps/embed/v1/directions?key=AIzaSyAqRwvWMQJltZhUvQ6LV0Kw0m-kRYwUBYw
+                                    src={`https://www.google.com/maps/embed/v1/directions?key=AIzaSyDZqfXy1xcje1qgbyaF-Kb_qoRtUJc_lik
                                         &origin=Bandaranaike+International+Airport,Sri+Lanka
                                         &destination=Bandaranaike+International+Airport,Sri+Lanka
                                         &waypoints=Negombo,Sri+Lanka
