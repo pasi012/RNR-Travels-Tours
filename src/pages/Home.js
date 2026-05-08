@@ -22,8 +22,9 @@ import place4 from "../assets/place17.jpg";
 import place5 from "../assets/place23.jpg";
 import place6 from "../assets/place24.jpg";
 
-import service1 from "../assets/travel-anywhere.jpg";
-import service3 from "../assets/airport-transfer.jpg";
+import service1 from "../assets/day trip.jpg";
+import service2 from "../assets/airport-transfer.jpg";
+import service3 from "../assets/custom tour.jpg";
 
 import pkg1 from "../assets/polonnaruwa-1.jpg";
 import pkg2 from "../assets/place21.jpg";
@@ -269,12 +270,9 @@ function Home() {
 
             {/* LEFT CONTENT */}
             <div className="lg:col-span-3">
-              <p className="mb-3 text-sm uppercase tracking-widest text-gray-400">
-                Welcome To
-              </p>
 
               <h2 className="mb-4 text-3xl font-extrabold sm:text-4xl md:text-5xl">
-                RNR Travels & Tours
+                Our Special Services
               </h2>
 
               <p className="mb-14 max-w-3xl text-gray-300">
@@ -284,24 +282,29 @@ function Home() {
 
               <div className="grid grid-cols-1 gap-12 md:grid-cols-3">
 
-                <div data-aos="fade-up" className="text-center">
+                <div
+                  onClick={() => navigate("/day-tours")}
+                  data-aos="fade-up" className="text-center"
+                  className="text-center cursor-pointer">
                   <img
                     src={service1}
                     className="mx-auto mb-6 h-44 w-44 rounded-full object-cover"
                     alt=""
                   />
                   <h3 className="mb-3 text-lg font-bold">
-                    Travel Around in Sri Lanka
+                    Day Tours
                   </h3>
                   <p className=" text-gray-400">
-                    Although Sri Lanka is small in size travelling around the island
-                    can be frustrating and time consuming.
+                    Even for day trips, traveling around Sri Lanka can sometimes be time-consuming despite its small size with best rates.
                   </p>
                 </div>
 
-                <div data-aos="fade-up" data-aos-delay="300" className="text-center">
+                <div
+                  onClick={() => navigate("/airport-transfer")}
+                  data-aos="fade-up" data-aos-delay="300" className="text-center"
+                  className="text-center cursor-pointer">
                   <img
-                    src={service3}
+                    src={service2}
                     className="mx-auto mb-6 h-44 w-44 rounded-full object-cover"
                     alt=""
                   />
@@ -310,6 +313,23 @@ function Home() {
                   </h3>
                   <p className="text-gray-400">
                     Convenient airport pickup and drop services with best rates.
+                  </p>
+                </div>
+
+                <div
+                  onClick={() => navigate("/custom-tour")}
+                  data-aos="fade-up" data-aos-delay="300" className="text-center"
+                  className="text-center cursor-pointer">
+                  <img
+                    src={service3}
+                    className="mx-auto mb-6 h-44 w-44 rounded-full object-cover"
+                    alt=""
+                  />
+                  <h3 className="mb-3 text-lg font-bold">
+                    Custom Tour with Driver
+                  </h3>
+                  <p className="text-gray-400">
+                    Explore Sri Lanka Your Way with a Custom Tour & Dedicated Driver with best rates.
                   </p>
                 </div>
 

@@ -26,11 +26,11 @@ export default function Navbar() {
         className={`transition-all duration-300
     ${scrolled ? "bg-black/80 backdrop-blur-md" : "bg-transparent"}`}
       >
-        <div className="mx-auto flex h-[90px] max-w-[1400px] items-center justify-between px-4 md:px-8">
+        <div className="mx-auto flex h-[85px] max-w-[1400px] items-center justify-between px-4 md:px-8">
 
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
-            <img src={logo} alt="Logo" className="h-20 w-auto" />
+            <img src={logo} alt="Logo" className="h-16 w-auto" />
           </Link>
 
           {/* Desktop Menu */}
@@ -39,7 +39,9 @@ export default function Navbar() {
               ["HOME", "/"],
               ["ABOUT", "/about"],
               ["TOUR PACKAGES", "/tour-packages"],
-              ["TAILOR MADE TOURS", "/custom-tour-packages"],
+              ["DAY TOURS", "/day-tours"],
+              ["AIRPORT TRANSFERS", "/airport-transfer"],
+              ["CUSTOM TOUR", "/custom-tour"],
               ["CONTACT", "/contact"],
             ].map(([label, path]) => (
               <NavLink
@@ -106,7 +108,9 @@ export default function Navbar() {
               ["HOME", "/"],
               ["ABOUT", "/about"],
               ["TOUR PACKAGES", "/tour-packages"],
-              ["TAILOR MADE TOURS", "/custom-tour-packages"],
+              ["DAY TOURS", "/day-tours"],
+              ["AIRPORT TRANSFERS", "/airport-transfer"],
+              ["CUSTOM TOUR", "/custom-tour"],
               ["CONTACT", "/contact"],
             ].map(([label, path]) => (
               <li key={label}>

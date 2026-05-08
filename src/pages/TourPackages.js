@@ -4,7 +4,7 @@ import "aos/dist/aos.css";
 
 import { useNavigate } from "react-router-dom";
 
-import aboutHero from "../assets/hero5.jpeg";
+import aboutHero from "../assets/hikkaduwa-2.jpg";
 
 import bus from "../assets/bus.png";
 

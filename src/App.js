@@ -42,30 +42,37 @@ import NatureAndAdventureTour from "./pages/tourPackages/NatureAndAdventureTour"
 import CoastalAndBeachTour from "./pages/tourPackages/CoastalAndBeachTour";
 import RamayanaTour from "./pages/tourPackages/RamayanaTour";
 import BookNow from "./pages/BookNow";
+import AirportTransfer from "./pages/AirportTransfer";
+import DayTours from "./pages/DayTours";
+
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <Router>
       <Navbar />
+      <ScrollToTop />
       <Routes>
-        
+
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/terms-condition" element={<TermsAndCondition />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/tour-packages" element={<TourPackages />} />
-        <Route path="/custom-tour-packages" element={<CustomTourPackages />} />
+        <Route path="/custom-tour" element={<CustomTourPackages />} />
         <Route path="/book-now" element={<BookNow />} />
+        <Route path="/airport-transfer" element={<AirportTransfer />} />
+        <Route path="/day-tours" element={<DayTours />} />
 
         {/* tours */}
         <Route path="/tour-packages/culture-heritage-tour" element={<CultureHeritageTour />} />
         <Route path="/tour-packages/nature-and-adventure-tour" element={<NatureAndAdventureTour />} />
         <Route path="/tour-packages/coastal-and-beach-tour" element={<CoastalAndBeachTour />} />
         <Route path="/tour-packages/ramayana-tour" element={<RamayanaTour />} />
-                
+
         <Route path="/places" element={<Places />} />
-        
+
         {/* places */}
         <Route path="/places/battalangunduwa" element={<Battalangunduwa />} />
         <Route path="/places/damro-tea" element={<DamroTea />} />
@@ -91,7 +98,7 @@ function App() {
         <Route path="/places/arugam-bay" element={<ArugamBay />} />
         <Route path="/places/katharagama" element={<Katharagama />} />
         <Route path="/places/polonnaruwa" element={<Polonnaruwa />} />
-        
+
       </Routes>
       <Footer />
     </Router>

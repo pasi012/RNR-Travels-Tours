@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
-import aboutHero from "../assets/hero5.jpeg";
+import aboutHero from "../assets/hero1.jpeg";
 import bus from "../assets/bus.png";
 
 function Contact() {
